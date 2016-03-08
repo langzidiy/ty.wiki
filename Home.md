@@ -18,7 +18,7 @@ json一级元素
 |        key                | valuetype       |                          说明                         |                                详细URL                                      |
 | -------------------- | --------------- | -----------------------------------------| ----------------------------------------------------------- |
 | status                   | boolean         |                                                          |                                                                                     |
-| detail                   | array               |                                                          |[/detail](#detail)                                                           |
+| detail                   | array               |                                                          |[detail(#detail)                                                           |
 
 json二级元素<a name="detail">detail </a>
 -----------
@@ -30,4 +30,44 @@ json二级元素<a name="detail">detail </a>
 | -------------------- | --------------- | -----------------------------------------| ----------------------------------------------------------- |
 | id                          | number          |                                                          |                                                                                    |
 | componentsPath  | string             |                                                          |                                                                                    |
-| style                      | json              |                                                            | [/style](index.html#style)                                            |
+| style                      | json              |                                                            | [style](style)   
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<a name="style">    
+
+------------sfdklasfdkl                                     |
