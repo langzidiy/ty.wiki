@@ -40,30 +40,30 @@ tueasy-service API 文档
 
 |        接口名         | HTTP方法  |  权限   |                                URL                                |完成状态 | 维护人  |
 | -------------------- | -------- | ------ | ----------------------------------------------------------------- |------ |------  |
-| 添加应用               | POST     | admin  | [/apps]()                                                           |   n   | hhq    |
-| 获取应用列表            | GET      | user   | [/apps]                                                           |   n   | hhq    |
-| 获取应用               | GET      | user   | [/apps/:id]                                                       |   n   | hhq    |
-| 更新应用               | PUT      | admin  | [/apps/:id]                                                       |   n   | hhq    |
-| 删除应用               | DELETE   | admin  | [/apps/:id]                                                       |   n   | hhq    |
-| 添加资源               | POST     | admin  | [/assets]                                                         |   n   | hhq    |
-| 添加资源               | DELETE   | admin  | [/assets/:id]                                                     |   n   | hhq    |
+| 添加应用               | POST     | admin  | [/apps]()                                                         |   n   | hhq    |
+| 获取应用列表            | GET      | user   | [/apps]()                                                         |   n   | hhq    |
+| 获取应用               | GET      | user   | [/apps/:id]()                                                     |   n   | hhq    |
+| 更新应用               | PUT      | admin  | [/apps/:id]()                                                     |   n   | hhq    |
+| 删除应用               | DELETE   | admin  | [/apps/:id]()                                                     |   n   | hhq    |
+| 添加资源               | POST     | admin  | [/assets]()                                                       |   n   | hhq    |
+| 添加资源               | DELETE   | admin  | [/assets/:id]()                                                   |   n   | hhq    |
 
 
 ###[数据源接口](data.html)
 
 |        接口名         | HTTP方法  |  权限   |                                URL                                |完成状态 | 维护人  |
 | -------------------- | -------- | ------ | ----------------------------------------------------------------- |------ |------  |
-| 添加数据库链接          | POST     | user   | [/connects]                                                       |   n   | hhq    |
-| 获取数据库链接列表       | GET      | user   | [/connects]                                                       |   n   | hhq    |
-| 获取数据库链接          | GET      | user   | [/connects/:id]                                                   |   n   | hhq    |
-| 更新数据库链接          | PUT      | user   | [/connects/:id]                                                   |   n   | hhq    |
-| 删除数据库链接          | DELETE   | user   | [/connects/:id]                                                   |   n   | hhq    |
-| 添加数据视图            | POST     | user   | [/views]                                                          |   n   | hhq    |
-| 获取数据视图列表         | GET      | user   | [/views]                                                          |   n   | hhq    |
-| 获取数据视图            | GET      | user   | [/views/:id]                                                      |   n   | hhq    |
-| 获取数据视图            | PUT      | user   | [/views/:id]                                                      |   n   | hhq    |
-| 获取数据视图            | DELETE   | user   | [/views/:id]                                                      |   n   | hhq    |
-| 获取数据视图数据         | GET      | user   | [/views/:id/json]                                                 |   n   | hhq    |
+| 添加数据库链接          | POST     | user   | [/connects]()                                                     |   n   | hhq    |
+| 获取数据库链接列表       | GET      | user   | [/connects]()                                                     |   n   | hhq    |
+| 获取数据库链接          | GET      | user   | [/connects/:id]()                                                 |   n   | hhq    |
+| 更新数据库链接          | PUT      | user   | [/connects/:id]()                                                 |   n   | hhq    |
+| 删除数据库链接          | DELETE   | user   | [/connects/:id]()                                                 |   n   | hhq    |
+| 添加数据视图            | POST     | user   | [/views]()                                                        |   n   | hhq    |
+| 获取数据视图列表         | GET      | user   | [/views]()                                                        |   n   | hhq    |
+| 获取数据视图            | GET      | user   | [/views/:id]()                                                    |   n   | hhq    |
+| 获取数据视图            | PUT      | user   | [/views/:id]()                                                    |   n   | hhq    |
+| 获取数据视图            | DELETE   | user   | [/views/:id]()                                                    |   n   | hhq    |
+| 获取数据视图数据         | GET      | user   | [/views/:id/json]()                                               |   n   | hhq    |
 
 
 
