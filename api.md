@@ -40,7 +40,7 @@ tueasy-service API 文档
 
 |        接口名         | HTTP方法  |  权限   |                                URL                                |完成状态 | 维护人  |
 | -------------------- | -------- | ------ | ----------------------------------------------------------------- |------ |------  |
-| 添加应用               | POST     | admin  | [/apps]                                                           |   n   | hhq    |
+| 添加应用               | POST     | admin  | [/apps]()                                                           |   n   | hhq    |
 | 获取应用列表            | GET      | user   | [/apps]                                                           |   n   | hhq    |
 | 获取应用               | GET      | user   | [/apps/:id]                                                       |   n   | hhq    |
 | 更新应用               | PUT      | admin  | [/apps/:id]                                                       |   n   | hhq    |
